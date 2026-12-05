@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 MCA student at Goa University | Full-stack web development & IoT projects<br><br>I'm Abhinav, an MCA student at Goa Business School, Goa University, with a BSc in Computer Science. I enjoy building practical software, from web applications to small IoT projects. I work with Java, Python, JavaScript, and C, and have experience with React, Node.js, MongoDB, and SQL databases. I've also explored machine learning using Scikit-learn and TensorFlow. Along with coding, I'm a former NCC Navy Petty Officer and enjoy volunteering at sports and community events. I'm always looking to learn new technologies and take on new projects.
 
 
